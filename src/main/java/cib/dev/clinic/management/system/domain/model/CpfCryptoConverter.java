@@ -4,16 +4,10 @@
  */
 package cib.dev.clinic.management.system.domain.model;
 
-/**
- *
- * @author digma
- */
-
 import jakarta.persistence.AttributeConverter;
 import jakarta.persistence.Converter;
 import java.util.Base64;
 import javax.crypto.Cipher;
-
 import javax.crypto.spec.SecretKeySpec;
 
 @Converter

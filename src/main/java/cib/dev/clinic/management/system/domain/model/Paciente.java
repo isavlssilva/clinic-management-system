@@ -116,8 +116,8 @@ public class Paciente {
 
     @Override
     public int hashCode() {
-        int hash = 5;
-        hash = 41 * hash + Objects.hashCode(this.id);
+        int hash = 7;
+        hash = 53 * hash + Objects.hashCode(this.id);
         return hash;
     }
 
@@ -135,4 +135,7 @@ public class Paciente {
         final Paciente other = (Paciente) obj;
         return Objects.equals(this.id, other.id);
     }
+    
+    
+    
 }
